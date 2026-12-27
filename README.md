@@ -20,7 +20,7 @@ pnpm add @adrelle/design-system
 To add the AI agent skill to your project (Cursor, Windsurf, Claude Code, Antigravity):
 
 ```bash
-npx skills add adrelle-invent/design-system
+npx skills add zerexei/software-engineering --skill adrelle-design-system frontend-standards
 ```
 
 ---
